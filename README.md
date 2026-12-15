@@ -1,10 +1,11 @@
 # GleamWall backtrader tutorials
 
-Code for the GleamWall backtrader video series. One folder per episode.
+Code for the GleamWall backtrader video series. One folder per episode. Folders are named `<episode number>-<topic>`
+(the episode 3 folder was previously called `bt3`).
 
 | Episode | Topic | Folder |
 |---|---|---|
-| 3 | Multi-asset rebalancing: SPY / QQQ / TLT / GLD, timer trap, out-of-sample and walk-forward tests | [`bt3/`](bt3) |
+| 3 | Multi-asset rebalancing: SPY / QQQ / TLT / GLD, timer trap, out-of-sample and walk-forward tests | [`03-multi-asset-rebalancing/`](03-multi-asset-rebalancing) |
 
 The code is for education only and is not investment advice.
 
