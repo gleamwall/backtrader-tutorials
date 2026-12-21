@@ -33,7 +33,7 @@ def one_product(product):
 
 
 def first_day_of_delivery_month(contract):
-    """合约代码 T2603.CFE → 2026-03-01；个人投资者不能持仓进入交割月，所以要在这一天之前搬走"""
+    """合约代码 T2603.CFE → 2026-03-01；个人通过国债托管账户审核后也可以参与交割；本例不交割，要在这一天之前换走"""
     ym = int(contract[-8:-4])
     return pd.Timestamp(2000 + ym // 100, ym % 100, 1)
 
